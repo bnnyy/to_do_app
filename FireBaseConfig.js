@@ -8,7 +8,15 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-
+const firebaseConfig = {
+  apiKey: "AIzaSyAk26Q-AfCLlGlqaUgEvvYGtnmZtuRGsig",
+  authDomain: "to-do-app-f2c86.firebaseapp.com",
+  projectId: "to-do-app-f2c86",
+  storageBucket: "to-do-app-f2c86.firebasestorage.app",
+  messagingSenderId: "849698896620",
+  appId: "1:849698896620:web:371fff6c60ba16ede983c9",
+  measurementId: "G-QVM3TCG65V"
+};
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
